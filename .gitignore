@@ -1,0 +1,11 @@
+# Build output
+*.o
+*.d
+*.elf
+kernel
+build/
+
+# IDE
+.idea/
+.vscode/
+cmake-build-*/
